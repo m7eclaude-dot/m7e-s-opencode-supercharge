@@ -1,0 +1,8 @@
+{
+  "plugins": [
+    "https://github.com/Mte90/opencode-auto-resume"
+  ],
+  "skills": [
+    "./.opencode/skills/firecrawl"
+  ]
+}
